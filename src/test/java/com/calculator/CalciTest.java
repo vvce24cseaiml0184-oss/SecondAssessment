@@ -4,17 +4,17 @@ package com.calculator;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class CalculatorTest {
+public class CalciTest {
 
-    Calculator calculator = new Calculator();
+    Calci calc = new Calci();
 
     @Test
     public void testAddition() {
-        assertEquals(10, calculator.add(5, 5));
+        assertEquals(8, calc.add(5, 3));
     }
 
     @Test
     public void testSubtraction() {
-        assertEquals(5, calculator.subtract(10, 5));
+        assertEquals(2, calc.subtract(5, 3));
     }
 }
